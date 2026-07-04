@@ -1,0 +1,10 @@
+{
+  "//": "Add this to Claude Desktop → Settings → Developer → Edit Config. Point the paths at your checkout.",
+  "mcpServers": {
+    "inbox": {
+      "command": "/ABSOLUTE/PATH/TO/inbox-mcp/.venv/bin/python",
+      "args": ["-m", "inbox_mcp.server"],
+      "cwd": "/ABSOLUTE/PATH/TO/inbox-mcp"
+    }
+  }
+}

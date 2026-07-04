@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Local demo database (rebuild with: python -m inbox_mcp.db)
+inbox_mcp/data/*.db
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
