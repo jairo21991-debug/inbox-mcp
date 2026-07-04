@@ -6,6 +6,10 @@ It generalizes a pattern I built and run in production: an agent orchestrator wi
 
 > Built with Python 3.11 and the official [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) (`mcp` 1.28). Runs over stdio; plugs into Claude Desktop, Cursor, or any MCP client.
 
+![inbox-mcp demo — an agent answering questions by calling the tools](demo.gif)
+
+<sub>The tool calls above are real (run `python demo.py`); the *Agent* lines are what an LLM synthesizes from the results.</sub>
+
 ---
 
 ## Why this exists
@@ -100,6 +104,8 @@ inbox_mcp/
 evals/
   cases.jsonl    # labeled retrieval cases
   run_evals.py   # Hit@k / Recall@k / MRR harness
+demo.py          # scripted agent demo (runs the real tools)
+demo.tape        # vhs script to regenerate demo.gif
 examples/
   claude_desktop_config.json
 ```
